@@ -180,6 +180,69 @@
       "desc": "평창과 강릉을 잇는 높이 832m 고개",
       "kind": "고개",
       "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%EA%B4%80%EB%A0%B9"
+    },
+    {
+      "region": "제주",
+      "name": "한라산",
+      "desc": "정상에 백록담이 있는 높이 1,947m 화산",
+      "kind": "산",
+      "source": "https://ko.wikipedia.org/wiki/%ED%95%9C%EB%9D%BC%EC%82%B0"
+    },
+    {
+      "region": "제주",
+      "name": "성산일출봉",
+      "desc": "사발 모양 분화구와 해돋이로 이름난 봉우리",
+      "kind": "산",
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89"
+    },
+    {
+      "region": "제주",
+      "name": "만장굴",
+      "desc": "용암이 흘러 만들어진 긴 동굴",
+      "kind": "동굴",
+      "source": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%A3%BC_%EA%B9%80%EB%85%95%EA%B5%B4%EA%B3%BC_%EB%A7%8C%EC%9E%A5%EA%B5%B4"
+    },
+    {
+      "region": "제주",
+      "name": "우도",
+      "desc": "소가 누운 모습을 닮은 제주 동쪽 섬",
+      "kind": "섬",
+      "source": "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%8F%84"
+    },
+    {
+      "region": "제주",
+      "name": "천지연폭포",
+      "desc": "울창한 숲속에 있는 높이 22m 폭포",
+      "kind": "폭포",
+      "source": "https://ko.wikipedia.org/wiki/%EC%B2%9C%EC%A7%80%EC%97%B0%ED%8F%AD%ED%8F%AC"
+    },
+    {
+      "region": "제주",
+      "name": "협재해수욕장",
+      "desc": "제주 서쪽 한림읍에 있는 해수욕장",
+      "kind": "바다",
+      "source": "https://ko.wikipedia.org/wiki/%ED%98%91%EC%9E%AC%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5"
+    },
+    {
+      "region": "제주",
+      "name": "용두암",
+      "desc": "용머리를 닮은 바닷가의 10m 바위",
+      "kind": "바위",
+      "source": "https://ko.wikipedia.org/wiki/%EC%9A%A9%EB%91%90%EC%95%94"
+    },
+    {
+      "region": "제주",
+      "name": "중문·대포 주상절리대",
+      "desc": "돌기둥이 늘어선 서귀포의 바닷가",
+      "kind": "바다",
+      "source": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%A3%BC_%EC%A4%91%EB%AC%B8%C2%B7%EB%8C%80%ED%8F%AC_%ED%95%B4%EC%95%88_%EC%A3%BC%EC%83%81%EC%A0%88%EB%A6%AC%EB%8C%80"
+    },
+    {
+      "region": "제주",
+      "name": "국립제주박물관",
+      "desc": "제주시에 있는 국립박물관",
+      "kind": "박물관",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EC%A0%9C%EC%A3%BC%EB%B0%95%EB%AC%BC%EA%B4%80"
     }
   ]
 }
