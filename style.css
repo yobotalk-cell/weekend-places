@@ -1,0 +1,158 @@
+/* 색을 바꾸고 싶으면 여기만 고치면 됩니다 */
+:root {
+  --green: #17613f;
+  --green-dark: #0f4930;
+  --green-soft: #dcebe1;
+  --page: #f1f6f2;
+  --card: #ffffff;
+  --text: #1b2b22;
+  --text-soft: #52655a;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font-family: "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  line-height: 1.6;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 맨 위 초록색 영역 */
+.top {
+  background: var(--green);
+  color: #fff;
+  padding: 56px 0 32px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.25rem, 7vw, 3.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+
+.intro {
+  margin: 12px 0 32px;
+  font-size: 1.125rem;
+}
+
+/* 지역 버튼 */
+.regions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.regions button {
+  min-height: 44px;
+  padding: 8px 22px;
+  border: 1.5px solid rgb(255 255 255 / 0.6);
+  border-radius: 999px;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.regions button:hover { background: var(--green-dark); }
+
+.regions button[aria-pressed="true"] {
+  border-color: #fff;
+  background: #fff;
+  color: var(--green-dark);
+}
+
+:focus-visible {
+  outline: 3px solid #f4c95d;
+  outline-offset: 3px;
+}
+
+/* 장소 카드 */
+main.wrap { padding-top: 32px; padding-bottom: 64px; }
+
+h2 { margin: 0 0 16px; font-size: 1.375rem; }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  min-height: 190px;
+  padding: 20px;
+  border-radius: 10px;
+  background: var(--card);
+  box-shadow: 0 1px 3px rgb(15 73 48 / 0.16);
+}
+
+.card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.card h3 { margin: 4px 0 0; font-size: 1.25rem; line-height: 1.35; }
+
+/* 엽서의 우표처럼 보이는 종류 표시 */
+.stamp {
+  flex: none;
+  display: grid;
+  place-items: center;
+  min-width: 58px;
+  height: 62px;
+  padding: 0 8px;
+  border: 2px dashed var(--green);
+  background: var(--green-soft);
+  color: var(--green-dark);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.card p { margin: 12px 0 16px; color: var(--text-soft); }
+
+.card a {
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 6px 0;
+  color: var(--green);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-underline-offset: 4px;
+}
+
+.message {
+  margin: 0;
+  padding: 32px 20px;
+  border: 2px dashed #9dbfab;
+  border-radius: 10px;
+  color: var(--text-soft);
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .top { padding: 36px 0 24px; }
+  .intro { margin-bottom: 24px; font-size: 1rem; }
+  .regions button { padding: 8px 18px; }
+  .card { min-height: 0; }
+}

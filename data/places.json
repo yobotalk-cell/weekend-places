@@ -1,0 +1,185 @@
+{
+  "regions": [
+    "서울",
+    "부산",
+    "강릉",
+    "제주"
+  ],
+  "places": [
+    {
+      "region": "서울",
+      "name": "경복궁",
+      "desc": "조선 왕조의 으뜸 궁궐",
+      "kind": "궁궐",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EB%B3%B5%EA%B6%81"
+    },
+    {
+      "region": "서울",
+      "name": "창덕궁",
+      "desc": "후원이 아름다운 유네스코 세계유산 궁궐",
+      "kind": "궁궐",
+      "source": "https://ko.wikipedia.org/wiki/%EC%B0%BD%EB%8D%95%EA%B6%81"
+    },
+    {
+      "region": "서울",
+      "name": "종묘",
+      "desc": "조선 왕과 왕비의 신주를 모신 사당",
+      "kind": "사당",
+      "source": "https://ko.wikipedia.org/wiki/%EC%A2%85%EB%AC%98"
+    },
+    {
+      "region": "서울",
+      "name": "북촌한옥마을",
+      "desc": "경복궁과 창덕궁 사이의 한옥 동네",
+      "kind": "마을",
+      "source": "https://ko.wikipedia.org/wiki/%EB%B6%81%EC%B4%8C_%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84"
+    },
+    {
+      "region": "서울",
+      "name": "남산",
+      "desc": "정상에 서울타워가 있는 도심 속 산",
+      "kind": "산",
+      "source": "https://ko.wikipedia.org/wiki/%EB%82%A8%EC%82%B0_(%EC%84%9C%EC%9A%B8)"
+    },
+    {
+      "region": "서울",
+      "name": "북한산",
+      "desc": "서울 북쪽에 솟은 높이 836m의 산",
+      "kind": "산",
+      "source": "https://ko.wikipedia.org/wiki/%EB%B6%81%ED%95%9C%EC%82%B0"
+    },
+    {
+      "region": "서울",
+      "name": "국립중앙박물관",
+      "desc": "용산에 있는 우리나라 대표 국립박물관",
+      "kind": "박물관",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80"
+    },
+    {
+      "region": "부산",
+      "name": "해운대해수욕장",
+      "desc": "모래사장이 1.5km 이어지는 큰 해수욕장",
+      "kind": "바다",
+      "source": "https://ko.wikipedia.org/wiki/%ED%95%B4%EC%9A%B4%EB%8C%80%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5"
+    },
+    {
+      "region": "부산",
+      "name": "광안리해수욕장",
+      "desc": "광안대교 야경이 보이는 해수욕장",
+      "kind": "바다",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B4%91%EC%95%88%EB%A6%AC%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5"
+    },
+    {
+      "region": "부산",
+      "name": "태종대",
+      "desc": "숲과 바위 절벽, 바다가 어우러진 명승지",
+      "kind": "바다",
+      "source": "https://ko.wikipedia.org/wiki/%ED%83%9C%EC%A2%85%EB%8C%80"
+    },
+    {
+      "region": "부산",
+      "name": "감천문화마을",
+      "desc": "벽화와 골목이 있는 산동네 예술 마을",
+      "kind": "마을",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B0%90%EC%B2%9C%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84"
+    },
+    {
+      "region": "부산",
+      "name": "해동용궁사",
+      "desc": "기장 바닷가에 자리한 절",
+      "kind": "절",
+      "source": "https://ko.wikipedia.org/wiki/%ED%95%B4%EB%8F%99%EC%9A%A9%EA%B6%81%EC%82%AC"
+    },
+    {
+      "region": "부산",
+      "name": "범어사",
+      "desc": "금정산에 있는 부산의 큰 절",
+      "kind": "절",
+      "source": "https://ko.wikipedia.org/wiki/%EB%B2%94%EC%96%B4%EC%82%AC"
+    },
+    {
+      "region": "부산",
+      "name": "금정산",
+      "desc": "고당봉이 가장 높은 부산의 화강암 산",
+      "kind": "산",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B8%88%EC%A0%95%EC%82%B0"
+    },
+    {
+      "region": "부산",
+      "name": "자갈치시장",
+      "desc": "남항 바닷가에 있는 부산 대표 어시장",
+      "kind": "시장",
+      "source": "https://ko.wikipedia.org/wiki/%EC%9E%90%EA%B0%88%EC%B9%98%EC%8B%9C%EC%9E%A5"
+    },
+    {
+      "region": "부산",
+      "name": "국립해양박물관",
+      "desc": "바다의 역사와 문화를 보여 주는 박물관",
+      "kind": "박물관",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%ED%95%B4%EC%96%91%EB%B0%95%EB%AC%BC%EA%B4%80"
+    },
+    {
+      "region": "강릉",
+      "name": "경포해수욕장",
+      "desc": "모래사장이 1.8km 이어지는 동해안 해변",
+      "kind": "바다",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B2%BD%ED%8F%AC%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5"
+    },
+    {
+      "region": "강릉",
+      "name": "경포대",
+      "desc": "관동팔경의 하나로 꼽히는 언덕 위 누각",
+      "kind": "누각",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B2%BD%ED%8F%AC%EB%8C%80"
+    },
+    {
+      "region": "강릉",
+      "name": "경포호",
+      "desc": "경포대와 함께 명승으로 지정된 호수",
+      "kind": "호수",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B2%BD%ED%8F%AC%ED%98%B8"
+    },
+    {
+      "region": "강릉",
+      "name": "오죽헌",
+      "desc": "신사임당과 율곡 이이가 태어난 집",
+      "kind": "고택",
+      "source": "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%A3%BD%ED%97%8C"
+    },
+    {
+      "region": "강릉",
+      "name": "선교장",
+      "desc": "99칸 규모의 조선 시대 양반 가옥",
+      "kind": "고택",
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%A0%EA%B5%90%EC%9E%A5"
+    },
+    {
+      "region": "강릉",
+      "name": "정동진",
+      "desc": "해돋이로 이름난 동해 바닷가",
+      "kind": "바다",
+      "source": "https://ko.wikipedia.org/wiki/%EC%A0%95%EB%8F%99%EC%A7%84"
+    },
+    {
+      "region": "강릉",
+      "name": "안목해변",
+      "desc": "모래사장이 500m쯤 이어지는 해변",
+      "kind": "바다",
+      "source": "https://ko.wikipedia.org/wiki/%EC%95%88%EB%AA%A9%ED%95%B4%EB%B3%80"
+    },
+    {
+      "region": "강릉",
+      "name": "소금강",
+      "desc": "작은 금강산이라 불리는 오대산 계곡",
+      "kind": "계곡",
+      "source": "https://ko.wikipedia.org/wiki/%EC%86%8C%EA%B8%88%EA%B0%95"
+    },
+    {
+      "region": "강릉",
+      "name": "대관령",
+      "desc": "평창과 강릉을 잇는 높이 832m 고개",
+      "kind": "고개",
+      "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%EA%B4%80%EB%A0%B9"
+    }
+  ]
+}

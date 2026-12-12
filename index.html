@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17613f">
+  <title>너와의 추억</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%2317613f'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>너와의 추억</h1>
+      <p class="intro">이번 주말에 어디갈래? 우리의 역사가 기록될거야</p>
+      <!-- 지역 버튼은 app.js 가 places.json 을 읽어서 채웁니다 -->
+      <div class="regions" id="regions" role="group" aria-label="지역 고르기"></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h2 id="result-title" aria-live="polite">장소를 불러오는 중이에요</h2>
+    <p class="message" id="message" hidden></p>
+    <ul class="cards" id="cards"></ul>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
